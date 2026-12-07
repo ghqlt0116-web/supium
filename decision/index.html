@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>지축역아테라 하자소송 종결 안내</title>
+<meta property="og:title" content="지축역아테라 하자소송 종결 안내">
+<meta property="og:description" content="법원 결정 내용과 그간의 경과를 안내드립니다.">
+<meta property="og:type" content="website">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap');
+
+:root {
+  --paper: #F5F3EE;
+  --card: #FFFFFF;
+  --ink: #21252B;
+  --ink-soft: #5B5F66;
+  --ink-faint: #93938C;
+  --navy: #16324F;
+  --navy-soft: #375A7F;
+  --line: #E1DDD1;
+  --gold: #B8860B;
+  --gold-bg: #FBF3DF;
+  --gold-ink: #7A5A08;
+  --brick: #A5432F;
+  --brick-bg: #FAECE7;
+  --brick-ink: #7A2F1E;
+  --sage: #3F6A4E;
+  --sage-bg: #E9F1EA;
+  --sage-ink: #2C4C36;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Pretendard', -apple-system, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: 56px;
+}
+
+.wrap { max-width: 560px; margin: 0 auto; }
+
+/* ── 히어로 ── */
+.hero {
+  background: var(--navy);
+  padding: 44px 24px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute; right: -60px; top: -80px;
+  width: 220px; height: 220px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.hero::before {
+  content: '';
+  position: absolute; right: -10px; top: 10px;
+  width: 140px; height: 140px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.eyebrow {
+  font-size: 12px; font-weight: 600; letter-spacing: 0.3px;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 18px;
+  position: relative; z-index: 1;
+}
+.eyebrow b { color: rgba(255,255,255,0.85); font-weight: 700; }
+.hero h1 {
+  font-size: 26px; font-weight: 800; line-height: 1.45;
+  color: #fff; letter-spacing: -0.3px;
+  margin-bottom: 16px;
+  position: relative; z-index: 1;
+}
+.hero h1 span { color: #E4C878; }
+.hero-desc {
+  font-size: 13.5px; line-height: 1.75;
+  color: rgba(255,255,255,0.6);
+  position: relative; z-index: 1;
+  max-width: 420px;
+}
+
+.prev-link {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-top: 22px;
+  text-decoration: none;
+  position: relative; z-index: 1;
+}
+.prev-link-icon {
+  width: 26px; height: 26px; border-radius: 7px;
+  background: rgba(255,255,255,0.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; flex-shrink: 0;
+}
+.prev-link-text { flex: 1; font-size: 12.5px; color: rgba(255,255,255,0.75); line-height: 1.5; }
+.prev-link-text strong { color: #fff; display: block; font-size: 13px; margin-bottom: 1px; }
+.prev-link-arrow { color: rgba(255,255,255,0.4); font-size: 15px; }
+
+/* ── 섹션 라벨 ── */
+.body { padding: 32px 20px 0; }
+.sec-label {
+  display: flex; align-items: baseline; gap: 10px;
+  margin: 40px 0 16px;
+}
+.sec-num {
+  font-size: 11px; font-weight: 700; color: var(--navy-soft);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.5px;
+}
+.sec-title { font-size: 15px; font-weight: 700; color: var(--ink); }
+.sec-label::after { content: ''; flex: 1; height: 1px; background: var(--line); margin-left: 4px; }
+
+/* ── 타임라인 스파인 ── */
+.spine { position: relative; padding-left: 28px; }
+.spine::before {
+  content: '';
+  position: absolute; left: 8px; top: 6px; bottom: 6px;
+  width: 1.5px; background: var(--line);
+}
+.spine-node { position: relative; margin-bottom: 22px; }
+.spine-node:last-child { margin-bottom: 0; }
+.spine-dot {
+  position: absolute; left: -28px; top: 3px;
+  width: 17px; height: 17px; border-radius: 50%;
+  background: var(--card); border: 2.5px solid var(--ink-faint);
+}
+.spine-dot.done { border-color: var(--sage); background: var(--sage); }
+.spine-dot.change { border-color: var(--gold); background: var(--gold); }
+.spine-dot.now { border-color: var(--brick); background: var(--card); }
+.spine-dot.now::after {
+  content: ''; position: absolute; inset: 3px; border-radius: 50%; background: var(--brick);
+}
+
+.node-date { font-size: 11.5px; font-weight: 700; color: var(--ink-faint); margin-bottom: 6px; letter-spacing: 0.2px; }
+.node-date.change { color: var(--gold-ink); }
+.node-date.now { color: var(--brick-ink); }
+
+.node-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 15px 16px;
+}
+.node-card.change { border-left: 3px solid var(--gold); }
+.node-card.now { border: 1px solid var(--brick); background: var(--brick-bg); }
+
+.node-tag {
+  display: inline-block;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.2px;
+  padding: 2px 8px; border-radius: 5px;
+  margin-bottom: 8px;
+}
+.tag-change { background: var(--gold-bg); color: var(--gold-ink); }
+.tag-now { background: var(--brick); color: #fff; }
+.tag-done { background: var(--sage-bg); color: var(--sage-ink); }
+
+.node-title { font-size: 14.5px; font-weight: 700; color: var(--ink); line-height: 1.4; margin-bottom: 6px; }
+.node-desc { font-size: 12.5px; color: var(--ink-soft); line-height: 1.7; }
+.node-desc + .node-desc { margin-top: 6px; }
+
+.mini-list { margin-top: 8px; }
+.mini-list li {
+  list-style: none; font-size: 12px; color: var(--ink-soft);
+  line-height: 1.8; padding-left: 12px; position: relative;
+}
+.mini-list li::before { content: '–'; position: absolute; left: 0; color: var(--navy-soft); }
+
+/* ── 확정 유지 항목 (컴팩트) ── */
+.kept-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+}
+.kept-item {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 13px;
+}
+.kept-item-title { font-size: 12.5px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+.kept-item-desc { font-size: 11px; color: var(--ink-faint); line-height: 1.5; }
+
+/* ── 투표 안내 (실제 공고 기반) ── */
+.vote-box {
+  background: var(--brick-bg);
+  border: 1px solid var(--brick);
+  border-radius: 14px;
+  padding: 18px 18px 16px;
+}
+.vote-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.vote-badge {
+  font-size: 10.5px; font-weight: 800; color: #fff;
+  background: var(--brick); border-radius: 6px; padding: 3px 8px;
+}
+.vote-num { font-size: 11px; color: var(--brick-ink); font-weight: 600; }
+.vote-title { font-size: 15.5px; font-weight: 800; color: var(--brick-ink); margin-bottom: 10px; line-height: 1.4; }
+.vote-desc { font-size: 12.5px; color: #6B3020; line-height: 1.75; margin-bottom: 14px; }
+
+.vote-detail-row {
+  display: flex; gap: 10px; padding: 9px 0;
+  border-top: 1px solid rgba(165,67,47,0.18);
+}
+.vote-detail-row:first-of-type { border-top: none; padding-top: 0; }
+.vote-detail-label { font-size: 12px; font-weight: 700; color: var(--brick-ink); width: 62px; flex-shrink: 0; }
+.vote-detail-value { font-size: 12px; color: #6B3020; line-height: 1.6; }
+.vote-detail-value strong { color: var(--brick-ink); }
+
+.vote-note {
+  margin-top: 14px; padding-top: 13px;
+  border-top: 1px solid rgba(165,67,47,0.18);
+  font-size: 11.5px; color: #6B3020; line-height: 1.7;
+}
+.vote-note b { color: var(--brick-ink); }
+
+/* ── 앞으로 절차 ── */
+.future-spine { position: relative; padding-left: 28px; }
+.future-spine::before {
+  content: '';
+  position: absolute; left: 8px; top: 6px; bottom: 6px;
+  width: 1.5px;
+  background-image: linear-gradient(var(--line) 60%, transparent 40%);
+  background-size: 1.5px 8px;
+}
+.future-node { position: relative; margin-bottom: 20px; }
+.future-node:last-child { margin-bottom: 0; }
+.future-dot {
+  position: absolute; left: -28px; top: 2px;
+  width: 17px; height: 17px; border-radius: 50%;
+  background: var(--paper); border: 2px dashed var(--ink-faint);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 8.5px; font-weight: 800; color: var(--ink-faint);
+}
+.future-title { font-size: 13.5px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+.future-desc { font-size: 12px; color: var(--ink-soft); line-height: 1.6; margin-bottom: 5px; }
+.future-when {
+  display: inline-block; font-size: 10.5px; font-weight: 700;
+  color: var(--navy-soft); background: rgba(55,90,127,0.08);
+  padding: 2px 8px; border-radius: 5px;
+}
+
+/* ── 맺음 ── */
+.closing {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 14.5px; font-weight: 500;
+  color: var(--ink); line-height: 2;
+  padding: 4px 2px;
+}
+
+.cta {
+  display: block; text-align: center;
+  background: var(--navy); color: #fff;
+  border-radius: 12px; padding: 16px;
+  font-size: 14px; font-weight: 700;
+  text-decoration: none; margin-top: 36px;
+  letter-spacing: 0.2px;
+}
+
+.footer {
+  text-align: center; font-size: 11px; color: var(--ink-faint);
+  line-height: 1.8; margin-top: 28px; padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+/* ── 결정 요약 ── */
+.rul-box{background:var(--card);border:1px solid var(--navy-soft);border-radius:14px;padding:18px 18px 16px}
+.rul-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.rul-badge{font-size:10.5px;font-weight:800;color:#fff;background:var(--navy);border-radius:6px;padding:3px 8px}
+.rul-num{font-size:11px;color:var(--navy-soft);font-weight:600}
+.rul-title{font-size:15.5px;font-weight:800;color:var(--navy);margin-bottom:8px;line-height:1.4}
+.rul-desc{font-size:12.5px;color:var(--ink-soft);line-height:1.75;margin-bottom:14px}
+.rul-row{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.rul-label{font-size:12px;font-weight:700;color:var(--navy);width:78px;flex-shrink:0}
+.rul-value{font-size:12px;color:var(--ink-soft);line-height:1.6}
+.rul-value strong{color:var(--ink)}
+.cta + .cta{margin-top:10px}
+.cta.sub{background:var(--card);color:var(--navy);border:1px solid var(--line)}
+.cta-note{font-size:11px;color:var(--ink-faint);line-height:1.6;margin-top:8px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="eyebrow">지축역아테라 · 입주자대표회의 · <b>2026년 12월</b></div>
+    <h1>금호건설과의 하자 합의,<br><span>법원 결정</span>으로<br>종결됩니다</h1>
+    <div class="hero-desc">법원이 하자 합의 내용을 그대로 반영한 결정을 내렸습니다. 결정 내용과 그간의 경과를 정리했습니다.</div>
+
+    <a class="prev-link" href="https://ghqlt0116-web.github.io/supium/1002/" target="_blank">
+      <span class="prev-link-icon">📄</span>
+      <span class="prev-link-text"><strong>10월 합의서 체결 안내</strong>지난 공지 다시 보기</span>
+      <span class="prev-link-arrow">›</span>
+    </a>
+  </div>
+
+  <div class="body">
+
+    <div class="sec-label"><span class="sec-num">01</span><span class="sec-title">법원 결정</span></div>
+    <div class="rul-box">
+      <div class="rul-head">
+        <span class="rul-badge">조정을 갈음하는 결정</span>
+        <span class="rul-num">의정부지방법원 고양지원</span>
+      </div>
+      <div class="rul-title">합의 내용대로 소송을 마무리하는 결정</div>
+      <div class="rul-desc">LH를 상대로 제기한 하자소송에서, 법원은 금호건설과 체결한 하자 합의서를 그대로 반영해 결정을 내렸습니다. 이의신청 기간이 지나면 확정판결과 같은 효력을 갖습니다.</div>
+      <div class="rul-row"><div class="rul-label">결정일</div><div class="rul-value">2026년 12월 1일</div></div>
+      <div class="rul-row"><div class="rul-label">확정</div><div class="rul-value"><strong>12월 말 확정 예정</strong> (이의신청 기간 경과 후)</div></div>
+      <div class="rul-row"><div class="rul-label">종결 범위</div><div class="rul-value">사용검사 전 하자, 2·3년차 하자</div></div>
+      <div class="rul-row"><div class="rul-label">5·10년차</div><div class="rul-value">이번 결정의 범위에서 제외, 관련 권리 유지</div></div>
+      <div class="rul-row"><div class="rul-label">합의서 의무</div><div class="rul-value">제4조(이의 제기 제한, BI 사용료 규정)를 포함한 합의서 전체가 결정 확정일부터 효력 발생</div></div>
+    </div>
+
+    <div class="sec-label"><span class="sec-num">02</span><span class="sec-title">그간의 경과</span></div>
+    <div class="spine">
+
+      <div class="spine-node">
+        <div class="spine-dot done"></div>
+        <div class="node-date">2024년 11월 ~ 2025년 5월</div>
+        <div class="node-card">
+          <span class="node-tag tag-done">완료</span>
+          <div class="node-title">법무법인 계약과 소송 준비</div>
+          <div class="node-desc">2024년 11월 법무법인과 위임계약을 체결하고, 2025년 2월 채권양도 접수를 마쳤습니다. 2025년 5월에는 시행사 LH에 하자보수 최고서를 발송했습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot done"></div>
+        <div class="node-date">2026년 1월 ~ 2월</div>
+        <div class="node-card">
+          <span class="node-tag tag-done">완료</span>
+          <div class="node-title">소 제기, 금호건설과 본격 협상</div>
+          <div class="node-desc">1월 2일 LH를 상대로 소장을 제출했고, 1월 중순부터 금호건설과 본격적인 협상을 시작했습니다. 이후 주 1회 이상 협의를 이어 왔습니다.</div>
+          <div class="node-desc">2월에는 협상 근거를 마련하기 위해 하자 전수조사를 실시했습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot done"></div>
+        <div class="node-date">2026년 4월 ~ 5월</div>
+        <div class="node-card">
+          <span class="node-tag tag-done">완료</span>
+          <div class="node-title">합의안 의결, 위임장 80% 이상 확보</div>
+          <div class="node-desc">4월 13일 입대의에서 2·3년차 하자 합의안을 의결했습니다. 입주민 여러분의 참여로 위임장 제출 80% 이상을 확보했고, 이후 브랜드가 '아테라'로 확정되었습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot change"></div>
+        <div class="node-date change">2026년 5월 ~ 7월</div>
+        <div class="node-card change">
+          <span class="node-tag tag-change">변경</span>
+          <div class="node-title">LH 부동의 대응, 합의 범위 확대</div>
+          <div class="node-desc">소송의 피고인 LH가 소취하에 동의하지 않아, 사용검사 전 하자까지 합의 범위에 포함하기로 했습니다. 대신 주차관제, 헬스장, 스쿨존 휴게실, 잔디광장 개선을 추가로 확보했습니다.</div>
+          <div class="node-desc">같은 기간에는 법무법인 비용 협의와 공동시공사 참여 조율도 진행했습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot done"></div>
+        <div class="node-date">2026년 9월 ~ 10월</div>
+        <div class="node-card">
+          <span class="node-tag tag-done">완료</span>
+          <div class="node-title">합의서 체결·공증, 법원에 조정 신청</div>
+          <div class="node-desc">9월 29일 금호건설 및 공동시공사와 합의서를 체결하고, 9월 30일 공증을 마쳤습니다. 10월에는 소송을 합의 내용대로 마무리하기 위해 법원에 조정을 신청했습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot done"></div>
+        <div class="node-date">2026년 11월</div>
+        <div class="node-card">
+          <span class="node-tag tag-done">진행</span>
+          <div class="node-title">합의공사 착수</div>
+          <div class="node-desc">지혜마루(스터디룸) 공사와 단지 BI 교체를 시작했고, LH 동의를 받아 주차관제·잔디광장·스쿨존 휴게실의 행위허가 절차를 진행하고 있습니다.</div>
+        </div>
+      </div>
+
+      <div class="spine-node">
+        <div class="spine-dot now"></div>
+        <div class="node-date now">2026년 12월 1일</div>
+        <div class="node-card now">
+          <span class="node-tag tag-now">현재</span>
+          <div class="node-title">법원, 조정을 갈음하는 결정</div>
+          <div class="node-desc">합의 내용을 그대로 반영한 결정이 내려졌습니다. 12월 말 확정되면 소송이 종결됩니다.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="sec-label"><span class="sec-num">03</span><span class="sec-title">합의로 확보한 내용</span></div>
+    <div class="kept-grid">
+      <div class="kept-item"><div class="kept-item-title">🏷️ 아테라 BI 교체</div><div class="kept-item-desc">외벽·문주·게시판 표기물</div></div>
+      <div class="kept-item"><div class="kept-item-title">🚗 주차관제시스템</div><div class="kept-item-desc">번호인식 차단기·키오스크</div></div>
+      <div class="kept-item"><div class="kept-item-title">📚 지혜마루</div><div class="kept-item-desc">스마트 멀티룸을 스터디룸으로</div></div>
+      <div class="kept-item"><div class="kept-item-title">🏋️ 헬스장 보강</div><div class="kept-item-desc">운동기구·스트레칭룸</div></div>
+      <div class="kept-item"><div class="kept-item-title">🌿 잔디광장</div><div class="kept-item-desc">탄성 코트 포장</div></div>
+      <div class="kept-item"><div class="kept-item-title">🚌 스쿨존 휴게실</div><div class="kept-item-desc">승강장 부스 설치</div></div>
+      <div class="kept-item"><div class="kept-item-title">🛏️ 게스트하우스</div><div class="kept-item-desc">가구·가전 비품 일체</div></div>
+      <div class="kept-item"><div class="kept-item-title">☕ 주민카페</div><div class="kept-item-desc">무인 커피머신·소모품</div></div>
+    </div>
+
+    <div class="sec-label"><span class="sec-num">04</span><span class="sec-title">앞으로 예정된 절차</span></div>
+    <div class="future-spine">
+      <div class="future-node">
+        <div class="future-dot">1</div>
+        <div class="future-title">법원 결정 확정</div>
+        <div class="future-desc">이의신청 기간이 지나면 확정되며, 확정 사실을 다시 안내드리겠습니다.</div>
+        <span class="future-when">12월 말 예정</span>
+      </div>
+      <div class="future-node">
+        <div class="future-dot">2</div>
+        <div class="future-title">합의공사 마무리</div>
+        <div class="future-desc">인허가 처리, 기상 여건, 업체 사정에 따라 항목별 일정은 조정될 수 있습니다.</div>
+        <span class="future-when">12월 중 목표</span>
+      </div>
+      <div class="future-node">
+        <div class="future-dot">3</div>
+        <div class="future-title">신규 시설 시범 운영</div>
+        <div class="future-desc">지혜마루, 헬스장 등 새로 조성한 시설을 시범 운영합니다.</div>
+        <span class="future-when">2027년 1월 예정</span>
+      </div>
+    </div>
+
+    <div class="sec-label"><span class="sec-num">05</span><span class="sec-title">입주민 여러분께</span></div>
+    <div class="closing">
+      2024년 11월 법무법인과 계약을 맺은 뒤 법원 결정에 이르기까지 약 2년이 걸렸습니다. 2026년 1월 소를 제기하면서 금호건설과의 협상이 본격화되었고, 이후 주 1회 이상 마주 앉아 합의안을 한 줄씩 다듬어 왔습니다.<br><br>
+      합의에 이르는 길이 순탄하지만은 않았습니다. 브랜드가 '아테라'로 바뀌면서 동의 절차를 다시 밟아야 했고, 명칭 변경 신청 과정에서는 등기부 기준으로 투표를 한 번 더 진행했습니다. 소송의 피고인 LH가 소취하에 동의하지 않으면서 합의 범위를 사용검사 전 하자까지 넓혀야 했고, 입대의는 그에 상응하는 대가로 주차관제, 헬스장, 스쿨존 휴게실, 잔디광장 개선을 추가로 요구해 확보했습니다.<br><br>
+      법무법인 성공보수는 계약서 해석을 두고 의견 차이가 커 시공사와 함께 3자 협의를 거쳤고, 금호건설뿐 아니라 공동시공사 여러 곳이 합의서에 함께 서명하도록 조율하는 데에도 적지 않은 시간이 들었습니다. 법원에 제출할 결정 문구는 5·10년차 하자에 대한 권리가 영향을 받지 않도록 여러 차례 고쳐 쓰며 확인했습니다.<br><br>
+      그 모든 과정에서 입대의는 우리 단지가 받을 수 있는 것을 지키고, 가능하다면 하나라도 더 늘리려 노력했습니다. 이번 합의는 주어진 여건 안에서 입대의가 최선을 다해 얻어낸 결과입니다.<br><br>
+      이 모든 과정은 위임과 동의에 함께해 주시고, 지금도 공사로 인한 불편을 감수해 주고 계신 입주민 여러분이 계셨기에 가능했습니다. 깊이 감사드립니다.<br><br>
+      남은 공사와 새 시설의 운영 준비까지 끝까지 챙기겠습니다.
+    </div>
+
+    <a class="cta" href="decision.pdf" target="_blank">법원 결정문 보기 (PDF)</a>
+    <div class="cta-note">개인정보 보호를 위해 위임장 기재란과 서명을 가리고,<br>세대별 위임장 제출 현황표는 제외했습니다.</div>
+
+    <div class="footer">
+      지축역아테라 입주자대표회의<br>
+      문의: 관리사무소 및 입대의 공식 채널
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
